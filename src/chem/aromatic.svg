@@ -1,0 +1,11 @@
+<svg stroke="currentColor" fill="currentColor"
+   xmlns="http://www.w3.org/2000/svg"
+   width="1000"
+   height="1000"
+   viewBox="0 0 1000 1000">
+  <!-- Benzene ring with aromatic circle (side 420, same stroke as alkane.svg) -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="22.926" stroke-width="42">
+    <polygon points="500,80 863.7,290 863.7,710 500,920 136.3,710 136.3,290" />
+    <circle cx="500" cy="500" r="199" />
+  </g>
+</svg>
