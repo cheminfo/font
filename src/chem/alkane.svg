@@ -1,0 +1,10 @@
+<svg stroke="currentColor" fill="currentColor"
+   xmlns="http://www.w3.org/2000/svg"
+   width="1000"
+   height="1000"
+   viewBox="0 0 1000 1000">
+  <!-- Zigzag alkane chain: 4 bonds of length 250 at 30° from horizontal -->
+  <polyline
+     points="67,562.5 283.5,437.5 500,562.5 716.5,437.5 933,562.5"
+     fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="22.926" stroke-width="42" />
+</svg>
