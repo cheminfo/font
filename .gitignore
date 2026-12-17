@@ -8,3 +8,5 @@ build/lib-react-tsx
 build/react.index.ts
 lib-react-cjs
 lib-react-esm
+.claude/*
+!.claude/skills/
