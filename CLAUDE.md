@@ -6,6 +6,8 @@ You need to create new icons and take care they match current design. When recei
 
 For each icon that is requested create a new PR. Only commit the SVG.
 
+To create or change an icon, follow the `create-icon` skill (`.claude/skills/create-icon/SKILL.md`): it is the step-by-step procedure, and this file holds the design rules it applies.
+
 ## Project structure
 
 - Source SVGs go in `src/<category>/` (e.g. `src/nmr/prediction.svg`)
@@ -72,7 +74,7 @@ When creating magnifier/search icons, copy the exact lens and handle geometry fr
 
 ### Preview workflow
 
-After every icon change, always run `npm run build` and then open the preview page (`/tmp/exercise-icons-test.html` or `docs/index.html`) so the user can visually verify the result.
+After every icon change, always run `npm run build` and then open `docs/index.html` so the user can visually verify the result.
 
 ### NMR spectra
 
