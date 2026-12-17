@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.30.0](https://github.com/cheminfo/font/compare/v1.29.0...v1.30.0) (2026-12-17)
+
+
+### Features
+
+* add alkane icon ([daa0030](https://github.com/cheminfo/font/commit/daa00301139be2bbdfaa0eb62f4faf209a17038b))
+* add aromatic icon ([64e140f](https://github.com/cheminfo/font/commit/64e140f4005cd18d7364d41aa878c5c516ef7ac3))
+* add chromatography baseline icons ([#94](https://github.com/cheminfo/font/issues/94)) ([2fcffb8](https://github.com/cheminfo/font/commit/2fcffb8e4b46c39fa772d2d4bf0158d84b81878d))
+
 ## [1.29.0](https://github.com/cheminfo/font/compare/v1.28.0...v1.29.0) (2026-11-02)
 
 
