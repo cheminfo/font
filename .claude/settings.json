@@ -1,6 +1,0 @@
-{
-  "permissions": {
-    "allow": ["Bash(find:*)", "Bash(open /tmp/fix-molfile-test.html)"],
-    "additionalDirectories": ["/tmp"]
-  }
-}
